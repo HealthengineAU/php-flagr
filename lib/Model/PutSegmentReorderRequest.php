@@ -168,7 +168,7 @@ class PutSegmentReorderRequest implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['segment_i_ds'] = isset($data['segment_i_ds']) ? $data['segment_i_ds'] : null;
     }

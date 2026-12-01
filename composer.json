@@ -16,7 +16,7 @@
         }
     ],
     "require": {
-        "php": "^7.4 || ^8.0",
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
         "ext-curl": "*",
         "ext-json": "*",
         "ext-mbstring": "*",
@@ -24,9 +24,9 @@
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.8",
-        "phpstan/phpstan": "^1.9",
-        "phpstan/extension-installer": "^1.2",
-        "phpstan/phpstan-strict-rules": "^1.4"
+        "phpstan/phpstan": "^2.3",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan-strict-rules": "^2.1"
     },
     "autoload": {
         "psr-4": { "Flagr\\Client\\" : "lib/" }
