@@ -173,7 +173,7 @@ class EvalDebugLog implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['msg'] = isset($data['msg']) ? $data['msg'] : null;
         $this->container['segment_debug_logs'] = isset($data['segment_debug_logs']) ? $data['segment_debug_logs'] : null;

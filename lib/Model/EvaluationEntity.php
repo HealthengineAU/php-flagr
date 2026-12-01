@@ -178,7 +178,7 @@ class EvaluationEntity implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['entity_context'] = isset($data['entity_context']) ? $data['entity_context'] : null;
         $this->container['entity_id'] = isset($data['entity_id']) ? $data['entity_id'] : null;

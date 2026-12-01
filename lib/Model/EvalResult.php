@@ -213,7 +213,7 @@ class EvalResult implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['eval_context'] = isset($data['eval_context']) ? $data['eval_context'] : null;
         $this->container['eval_debug_log'] = isset($data['eval_debug_log']) ? $data['eval_debug_log'] : null;

@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Support for PHP 8.3, 8.4, and 8.5.
+
+### Changed
+
+- Migrated CI from Travis CI to CircleCI.
+
+### Fixed
+
+- Implicitly nullable parameter deprecations.
+
+### Removed
+
+- Support for PHP 7.4, 8.0, 8.1, and 8.2.
+
 ## [v2.0.0] - 2022-12-05
 
 ### Added
